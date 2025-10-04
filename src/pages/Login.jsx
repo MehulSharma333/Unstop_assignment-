@@ -57,7 +57,6 @@ const Login = () => {
     if (!validate()) return;
 
     setLoading(true);
-    console.log("Remember flag at login:", formData.remember);
 
     try {
         const { data } = await axios.post("https://dummyjson.com/auth/login", {
